@@ -33,3 +33,9 @@ MIT License - See LICENSE
 Part of ASDC V7.0 ecosystem  
 Created by TUCH Systems Research Laboratory  
 **Status**: 🟢 Production Ready
+
+
+--- 
+
+Copyright 2026 Walter Calmels
+All rights reserved.
