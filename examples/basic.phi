@@ -1,0 +1,6 @@
+﻿# Basic Prediction - Φ-SPEC
+
+symbol = "AAPL"
+prediction = @φPredict.predict[symbol, {accuracy: 79.3, latency: 0.3ms}]
+if prediction.confidence > 0.85:
+  → prediction
